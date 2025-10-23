@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PTZAbsoluteEx xmlns="http://www.isapi.org/ver20/XMLSchema" version="2.0">
+    <elevation>10.000</elevation>
+    <azimuth>120.000</azimuth>
+    <absoluteZoom>5.000</absoluteZoom>
+    <!-- Optional fields if supported by the model: -->
+    <focus>1000</focus>
+    <focalLen>50</focalLen>
+    <isContinuousTrackingEnabled>false</isContinuousTrackingEnabled>
+</PTZAbsoluteEx>
